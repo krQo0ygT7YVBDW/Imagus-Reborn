@@ -16,6 +16,10 @@ class XMLHttpRequest {
         this.#xhr.setRequestHeader(header, value);
     }
 
+    overrideMimeType(mimeType) {
+        this.#xhr.overrideMimeType(mimeType);
+    }
+
     async send(data) {
         try {
             await (new Promise((resolve, reject) => {
