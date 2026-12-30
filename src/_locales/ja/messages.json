@@ -1,0 +1,1262 @@
+{
+  "APP_DESCRIPTION": {
+    "message": "サムネイルを拡大し、マウスホバーでリンク先の画像・動画を表示します。"
+  },
+  "NAV_SIEVE": {
+    "message": "Sieve"
+  },
+  "NAV_GRANTS": {
+    "message": "許可設定"
+  },
+  "NAV_INFO": {
+    "message": "情報"
+  },
+  "SHORTCUTS": {
+    "message": "ショートカット"
+  },
+  "PH_CLICKFORSAMPLE": {
+    "message": "クリックして例を表示..."
+  },
+  "DISABLED": {
+    "message": "無効"
+  },
+  "LOADING": {
+    "message": "読み込み中..."
+  },
+  "DETAILS": {
+    "message": "詳細"
+  },
+  "AREYOUSURE": {
+    "message": "本当によろしいですか？"
+  },
+  "DELITEMS": {
+    "message": "これらのルールを削除しますか？"
+  },
+  "ALLRULES": {
+    "message": "すべてのルール"
+  },
+  "EMPTY": {
+    "message": "空です..."
+  },
+  "NOMATCH": {
+    "message": "一致なし..."
+  },
+  "SEARCH": {
+    "message": "検索..."
+  },
+  "SEARCH_TIP": {
+    "message": "正規表現が使用できます。\n末尾にスペースを1つ付けるとノートも検索します。\n末尾にスペースを2つ付けるとすべてのフィールドを検索します。\n数字を入力するとルールのインデックスで一致します。\n先頭に <b>!</b> を付けると検索を反転します。"
+  },
+  "INVALIDFORMAT": {
+    "message": "形式が無効です！"
+  },
+  "BUTTON_RESET": {
+    "message": "すべてリセット"
+  },
+  "BUTTON_SAVE": {
+    "message": "保存"
+  },
+  "HZ_ENABLED": {
+    "message": "有効"
+  },
+  "HZ_DISABLED": {
+    "message": "無効"
+  },
+  "HZ_ENABLED_PAGE_RELOAD": {
+    "message": "ページ再読み込みまで有効"
+  },
+  "HZ_ENDIS_WHEN": {
+    "message": "押したとき"
+  },
+  "HZ_ENDIS_NONE": {
+    "message": "なし"
+  },
+  "HZ_ENDIS_TIP": {
+    "message": "<b>無効</b> で押すキーが <b>なし</b> — 常に有効。\n<b>無効</b> で押すキーが (<b>キー/ボタン</b>) — 選択したキー/ボタンを押している間だけ無効、それ以外は有効。\n<b>有効</b> で押すキーが <b>なし</b> — 常に無効。\n<b>有効</b> で押すキーが (<b>キー/ボタン</b>) — 修飾キー/ボタンを押している間だけ有効、それ以外は無効。\n<b>ページ再読み込みまで有効</b> — 「<b>有効</b>」のように動作し、ページが再読み込みされるまで「<b>無効</b> で押すキーが (<b>キー/ボタン</b>)」に切り替わります。"
+  },
+  "HZ_DELAY": {
+    "message": "表示遅延 (ms)"
+  },
+  "HZ_ZOOMRESIZED": {
+    "message": "ズームする最小サイズ差"
+  },
+  "HZ_ZOOMRESIZED_TIP": {
+    "message": "元の画像がサムネイル版より何パーセント以上大きければポップアップを表示するかを指定します。"
+  },
+  "HZ_HIRES": {
+    "message": "高解像度の画像を優先する"
+  },
+  "HZ_HIRES_TIP": {
+    "message": "多くのホストは同じ画像の異なるサイズを提供します。フィルターはこれらの画像のURLを生成し、高解像度（通常は元画像）と低解像度（中サイズの画像、約800-1024px）としてマークできます。\nこのオプションがオフの場合、デフォルトでは低解像度が表示されますが、Tabキーでいつでも解像度を切り替えられます（またはフルズーム時にキャプションの寸法をクリック）。\nキャプションに画像寸法を表示する設定が有効な場合、寸法の色（キャプションのスタイルに依存）が低解像度ではシアンまたは赤になり、より大きな画像がある可能性を示します。"
+  },
+  "HZ_HIRESONFZ": {
+    "message": "フルズーム時に高解像度を読み込む"
+  },
+  "HZ_HIRESONFZ_TIP": {
+    "message": "フルズームに入る際、画像の寸法比（常に長い辺を短い辺で割った値）が指定値以上の場合、高解像度の画像を読み込もうとします。"
+  },
+  "HZ_PLACEMENT": {
+    "message": "ポップアップの配置"
+  },
+  "HZ_FULLSPACE": {
+    "message": "利用可能なスペースをすべて使用"
+  },
+  "HZ_SCALEUP_TIP": {
+    "message": "ホットキーでも切り替え可能です。"
+  },
+  "HZ_SCALEUP": {
+    "message": "小さい画像をウィンドウに合わせて拡大"
+  },
+  "HZ_PLACEMENT_CURCOR": {
+    "message": "カーソルをポップアップの角に"
+  },
+  "HZ_PLACEMENT_CURSIDE": {
+    "message": "カーソルをポップアップの辺に"
+  },
+  "HZ_PLACEMENT_CENTER": {
+    "message": "中央"
+  },
+  "HZ_PRELOAD": {
+    "message": "画像の事前読み込み"
+  },
+  "HZ_PRELOAD_NO": {
+    "message": "事前読み込みなし"
+  },
+  "HZ_PRELOAD_MOUSEOVER": {
+    "message": "マウスオーバー時"
+  },
+  "HZ_PRELOAD_PAGELOAD": {
+    "message": "ページ読み込み時"
+  },
+  "HZ_FULLZOOM": {
+    "message": "フルズーム"
+  },
+  "HZ_MARKONHOVER": {
+    "message": "ズーム可能な要素をマーク"
+  },
+  "HZ_MARKONHOVER_O_SOLID": {
+    "message": "実線のアウトライン"
+  },
+  "HZ_MARKONHOVER_O_DASHED": {
+    "message": "破線のアウトライン"
+  },
+  "HZ_MARKONHOVER_O_DOTTED": {
+    "message": "点線のアウトライン"
+  },
+  "HZ_HOVER_CSS": {
+    "message": "ズーム可能な要素のスタイル (CSS)"
+  },
+  "HZ_THUMBASBG": {
+    "message": "サムネイルをポップアップの背景として使用"
+  },
+  "HZ_THUMBASBGMASK": {
+    "message": "マスクの色と不透明度"
+  },
+  "HZ_MEDIA": {
+    "message": "メディア"
+  },
+  "HZ_CAPTION": {
+    "message": "キャプション"
+  },
+  "HZ_CAP_POS": {
+    "message": "キャプションの配置"
+  },
+  "HZ_CAP_TOP": {
+    "message": "上"
+  },
+  "HZ_CAP_BOTTOM": {
+    "message": "下"
+  },
+  "HZ_CAP_WRAP": {
+    "message": "デフォルトでキャプションを折り返す"
+  },
+  "HZ_CAP_OVER": {
+    "message": "キャプションを画像の上に表示"
+  },
+  "HZ_CAP_NOSBAR": {
+    "message": "ツールチップを防ぐ（ステータスバーが非表示の場合に便利）"
+  },
+  "HZ_CAP_WH": {
+    "message": "画像/動画の寸法を表示"
+  },
+  "HZ_APPEARANCE": {
+    "message": "外観"
+  },
+  "HZ_FOLLOW": {
+    "message": "非表示中もカーソルに追従"
+  },
+  "HZ_MOVE": {
+    "message": "カーソルでポップアップを移動"
+  },
+  "HZ_WAITHIDE": {
+    "message": "次のズームを開始する前に待機"
+  },
+  "SC_PREFS": {
+    "message": "設定"
+  },
+  "SC_MENU": {
+    "message": "メニューを表示"
+  },
+  "SC_FLIPH": {
+    "message": "左右反転"
+  },
+  "SC_FLIPV": {
+    "message": "上下反転"
+  },
+  "SC_ROTL": {
+    "message": "左に回転"
+  },
+  "SC_ROTR": {
+    "message": "右に回転"
+  },
+  "SC_MORIG": {
+    "message": "原寸大"
+  },
+  "SC_MFIT": {
+    "message": "自動フィット"
+  },
+  "SC_MFITBOTH": {
+    "message": "両方にフィット"
+  },
+  "SC_MFITW": {
+    "message": "幅にフィット"
+  },
+  "SC_MFITH": {
+    "message": "高さにフィット"
+  },
+  "SC_MZOOMLOCK": {
+    "message": "ズームロック"
+  },
+  "SC_SCRLVIDWITHKEY": {
+    "message": "動画をスクロールするにはCtrlを押し続ける"
+  },
+  "OP_ZOOM": {
+    "message": "画像上でCtrl + 右クリックするとポップアップに表示"
+  },
+  "TLS_SENDIMGTO": {
+    "message": "画像を送信..."
+  },
+  "SIV_BUTT_NEW": {
+    "message": "新しいルール"
+  },
+  "SIV_BUTT_DEL": {
+    "message": "すべてまたは選択したものを削除"
+  },
+  "SIV_BUTT_TOGGLE": {
+    "message": "すべてまたは選択したものを無効/有効"
+  },
+  "SIV_BUTT_IMP": {
+    "message": "インポート"
+  },
+  "SIV_BUTT_EXP": {
+    "message": "すべてまたは選択したものをエクスポート。\nCtrl: 新しいタブにエクスポート。"
+  },
+  "SIV_BUTT_COPY": {
+    "message": "すべてまたは選択したルールをクリップボードにコピー。"
+  },
+  "SIV_BUTT_UPD": {
+    "message": "Sieveを更新"
+  },
+  "SIV_REN_RULE": {
+    "message": "ルール名を変更"
+  },
+  "SIV_TOG_RULE": {
+    "message": "ルールを無効/有効"
+  },
+  "SIV_DEL_RULE": {
+    "message": "ルールを削除"
+  },
+  "SIV_EXP_RULE": {
+    "message": "ルールをエクスポート。\nCtrl: 新しいタブにエクスポート。"
+  },
+  "SIV_COPY_RULE": {
+    "message": "ルールをクリップボードにコピー。"
+  },
+  "SIV_FORMAT_JS": {
+    "message": "JavaScriptコードを整形"
+  },
+  "SIV_FULL_RULE": {
+    "message": "ルールをフルビューポートに展開/折りたたみ"
+  },
+  "SIV_TEST_REGEX": {
+    "message": "正規表現をテスト"
+  },
+  "SIV_REGEX": {
+    "message": "正規表現"
+  },
+  "SIV_TEST_STRING": {
+    "message": "テスト文字列（1行に1つ）"
+  },
+  "SIV_TEST": {
+    "message": "テスト"
+  },
+  "SIV_CLOSE": {
+    "message": "閉じる"
+  },
+  "SIV_APPLY": {
+    "message": "適用"
+  },
+  "SIV_CANCEL": {
+    "message": "キャンセル"
+  },
+  "SIV_INVALID_REGEX": {
+    "message": "無効な正規表現"
+  },
+  "SIV_MATCH": {
+    "message": "一致"
+  },
+  "SIV_NO_MATCH": {
+    "message": "一致なし"
+  },
+  "SIV_MATCHED_TEXT": {
+    "message": "一致したテキスト"
+  },
+  "SIV_MATCHED_EMPTY": {
+    "message": "空文字列に一致"
+  },
+  "SIV_GROUP": {
+    "message": "グループ"
+  },
+  "SIV_UNDEFINED": {
+    "message": "未定義"
+  },
+  "SIV_CI": {
+    "message": "大文字小文字を区別しない"
+  },
+  "SIV_DC": {
+    "message": "このパラメータで一致した結果URLをデコード"
+  },
+  "SIV_LOOP": {
+    "message": "結果URLでSieveを再ループ"
+  },
+  "SIV_USEIMG": {
+    "message": "\"link\"より\"img\"を優先"
+  },
+  "SAVE_ALERT": {
+    "message": "変更を保存するか、ページを再読み込みしてください"
+  },
+  "SIV_UPDALERT": {
+    "message": "• 実際のルールが追加・更新されます。\n• 「_」で始まるルールはそのまま保持されます。\n• その他のルールは削除されます。\n\n続行しますか？"
+  },
+  "SIV_LOCALALERT": {
+    "message": "デフォルトのSieveを読み込みますか？"
+  },
+  "SIV_ERR_EMPTYRULE": {
+    "message": "保存失敗 — ルールに不足：Name、Link または Img。"
+  },
+  "SIV_ERR_MISSINGFIELDS": {
+    "message": "保存失敗 — ルールに不足：Link または Img。"
+  },
+  "SIV_ERR_EMPTYNAME": {
+    "message": "ルール名は空にできません！"
+  },
+  "SIV_ERR_DUPENAME": {
+    "message": "すべてのルールは一意の名前を持つ必要があります！"
+  },
+  "SIV_DETAILS": {
+    "message": "<b>マウス左</b>ボタンでドラッグして並べ替え<br><b>Ctrl + マウス左</b>：選択（<b>Shift</b>で複数選択）<br><b>Esc</b>：選択解除<br><b>マウス右</b>：名前変更（<b>Esc</b>/<b>Enter</b>で終了）<br><b>Del</b>、<b>Ctrl + マウス右</b>：削除<br><b>Ctrl + Space</b>、<b>Shift + マウス右</b>：無効/有効<br><b>Ctrl + I</b>、<b>Ins</b>：インポート<br><b>Ctrl + E</b>、<b>Alt + マウス右</b>：エクスポート<br><b>Ctrl + S</b>：保存"
+  },
+  "GRNT_RULEPERLINE": {
+    "message": "1行に1ルール。詳細は上の詳細ボタンをクリックしてください。"
+  },
+  "PREF_IMPORT": {
+    "message": "設定をインポート"
+  },
+  "PREF_EXPORT": {
+    "message": "設定をエクスポート"
+  },
+  "HZ_PRELOAD_MINIMAL": {
+    "message": "最小限"
+  },
+  "HZ_PRELOAD_TIP": {
+    "message": "<b>事前読み込みなし</b> - 一度に1つの画像しか読み込めません\n<b>最小限</b> - 複数の画像を同時に読み込めます。読み込みが始まった画像は、マウスカーソルがターゲットから離れても完了します\n<b>マウスオーバー時</b> - マウスオーバーですぐに読み込みを開始\n<b>ページ読み込み時</b> - ページを開いた後にすべての画像の読み込みを開始"
+  },
+  "HZ_CAP_TEXT": {
+    "message": "キャプションテキストを表示"
+  },
+  "HZ_FZTOOLBAR": {
+    "message": "ツールバーを表示"
+  },
+  "HZ_TOOLBAR_BTNS_TIP": {
+    "message": "使用可能なボタン：\n<b>X</b> - ツールバーを隠す\n<b>S</b> - 保存（ダウンロード）\n<b>O</b> - 新しいタブ/ウィンドウで開く\n<b>C</b> - URL（またはアルバム）をコピー\n<b>T</b> - キャプションテキストをコピー\n<b>I</b> - 画像または動画フレームをコピー\n<b>G</b> - ギャラリーモード\n<b>#</b> - 移動/検索\n<b>R</b> - 回転\n<b>F</b> - フルスクリーン切り替え\n<b>P</b> - 設定を開く\n\nデフォルト：XSOCTIG#RFP"
+  },
+  "HZ_FZTOOLBAR_BTNS": {
+    "message": "ツールバーのボタン"
+  },
+  "TOOLBAR_IMG": {
+    "message": "画像にホバー時"
+  },
+  "TOOLBAR_CORNER": {
+    "message": "右上角にホバー時"
+  },
+  "TOOLBAR_ALWAYS": {
+    "message": "常に"
+  },
+  "TOOLBAR_EXPANDED": {
+    "message": "常に展開"
+  },
+  "TOOLBAR_NEVER": {
+    "message": "表示しない"
+  },
+  "HIDE_TOOLBAR": {
+    "message": "ツールバーを隠す"
+  },
+  "SAVE": {
+    "message": "保存"
+  },
+  "OPEN_IN_NEW_TAB": {
+    "message": "新しいタブで開く\n+Ctrl/中クリック：バックグラウンド\n+Shift：ポップアップウィンドウ"
+  },
+  "COPY_URL": {
+    "message": "URLをコピー\nダブルクリック：アルバム全体をコピー"
+  },
+  "COPY_URL_DONE": {
+    "message": "URLをコピーしました"
+  },
+  "COPY_URLS_DONE": {
+    "message": "すべてのURLをコピーしました"
+  },
+  "COPY_IMG": {
+    "message": "画像をコピー"
+  },
+  "COPY_IMG_START": {
+    "message": "画像をコピー中..."
+  },
+  "COPY_IMG_DONE": {
+    "message": "画像をコピーしました"
+  },
+  "COPY_IMG_FAIL": {
+    "message": "画像のコピーに失敗しました"
+  },
+  "COPY_CAPTION": {
+    "message": "キャプションテキストをコピー"
+  },
+  "COPY_CAPTION_DONE": {
+    "message": "キャプションテキストをコピーしました"
+  },
+  "GALLERY": {
+    "message": "ギャラリー"
+  },
+  "FULLSCREEN": {
+    "message": "フルスクリーン"
+  },
+  "SC_FULLSCREEN": {
+    "message": "フルスクリーン切り替え"
+  },
+  "GOTO_SEARCH": {
+    "message": "移動 / 検索"
+  },
+  "ROTATE_RIGHT": {
+    "message": "時計回りに回転"
+  },
+  "PREFERENCES": {
+    "message": "設定"
+  },
+  "HZ_FZDEFAULT": {
+    "message": "常にフルズームモードで表示"
+  },
+  "HZ_FZMODE": {
+    "message": "移動モード"
+  },
+  "HZ_FZMODE_FOLLOW": {
+    "message": "マウスカーソルで移動"
+  },
+  "HZ_FZMODE_DRAG": {
+    "message": "ドラッグで移動"
+  },
+  "HZ_FZMODE_TIP": {
+    "message": "最初のモードでは、画像が画面より小さい場合は常に中央に配置され、そうでない場合は画面上のカーソル位置に比例してズームされます。また、マウスカーソルの移動に合わせて位置が変わります。\n2番目のモードでは画像の位置は固定ですが、ドラッグで変更できます。"
+  },
+  "HZ_RESIZEMODE": {
+    "message": "リサイズモード"
+  },
+  "HZ_RESIZEMODE_MEMORY": {
+    "message": "最後に使用したものを記憶"
+  },
+  "HZ_CAP_STYLE": {
+    "message": "キャプションのスタイル"
+  },
+  "HZ_CAP_STYLE_DARK": {
+    "message": "ダーク"
+  },
+  "HZ_CAP_STYLE_LIGHT": {
+    "message": "ライト"
+  },
+  "HZ_MARKONHOVER_TIP": {
+    "message": "マウスカーソルをリンクやサムネイルに移動し、ズーム対象がある場合：\n• <span style=\"padding: 1px; translate: -1px -1px; outline: rgb(255, 120, 120) dashed 2px; box-shadow: white 0px 0px 0px 2px; border-radius: 2px;\">ターゲット</span>のアウトラインを変更できます（詳細モードでカスタマイズ可能）\n• または/および <b class=\"cur_zmin\">カーソルを変更できます</b>"
+  },
+  "HZ_FULLSPACE_TIP": {
+    "message": "このオプションを有効にすると、カーソルとページ端の間に十分なスペースがない場合、ポップアップをマウスカーソルの下に展開できます。\n配置が中央（前のオプション）に設定されている場合、この有効化は効果がなく、ポップアップは常に利用可能なスペースをすべて使用します。"
+  },
+  "HZ_PILEWHEEL": {
+    "message": "マウスホイールでアルバムをスクロール"
+  },
+  "HZ_PILEWHEEL_TIP": {
+    "message": "マウスホイールを使ってアルバムの項目間を移動できます（ショートカットに加えて）。\n有効にすると、ポップアップ表示中はページのスクロールが防止されます。\nフルズームでは2つのモードで動作します：\n• 画像上ではズーム\n• 画像外またはウィンドウ端付近（100px）でスクロールすると画像切り替え"
+  },
+  "HZ_FZONPRESS": {
+    "message": "右マウスボタンで有効化"
+  },
+  "HZ_HISTORY": {
+    "message": "ホバーしたリンクをブラウザ履歴に追加"
+  },
+  "HZ_HISTORY_TIP": {
+    "message": "ポップアップが表示されると、ホバーしたリンクを自動的に訪問済みとしてマークします。\nアルバムの場合、少なくとも最初の2項目を表示する必要があります。\nショートカット（下記参照）で手動でリンクをマークすることも可能です。リンクがすでに履歴にある場合は削除されます。\n<b>Shift + ショートカットキー</b>でこのオプションをオン/オフできます。"
+  },
+  "IMPR_CLEAR_DATA": {
+    "message": "インポート前にデータをクリア"
+  },
+  "IMPR_FROM_FILE": {
+    "message": "ファイルから"
+  },
+  "IMPR_FROM_TEXT": {
+    "message": "テキストから"
+  },
+  "IMPR_IMPORT": {
+    "message": "インポート"
+  },
+  "IMPR_OVERWRITE": {
+    "message": "既存のデータを置き換え"
+  },
+  "IMPR_HINT": {
+    "message": "Esc: 閉じる | Ctrl + Enter: テキストからインポート | Alt + R: データを置き換え | Alt + C: データをクリア"
+  },
+  "LANGUAGE": {
+    "message": "言語"
+  },
+  "TRANSLATIONS": {
+    "message": "翻訳"
+  },
+  "TRANSLATIONS_TIP": {
+    "message": "翻訳者になりたい場合は、<a data-mail>このアドレス</a>にメールを送り、話せる言語を記載してください。"
+  },
+  "TRANSLATORS": {
+    "message": "翻訳者"
+  },
+  "HZ_ENDIS_RIGHT_BUTTON": {
+    "message": "右ボタン"
+  },
+  "SIV_AUTOUPDATE": {
+    "message": "Sieveを自動更新"
+  },
+  "ADVANCED": {
+    "message": "詳細"
+  },
+  "HZ_SCOFFININPUT": {
+    "message": "テキスト編集中はショートカットを無効化"
+  },
+  "HZ_CSS": {
+    "message": "カスタムスタイル (CSS)"
+  },
+  "HZ_CSS_OPTIONS": {
+    "message": "オプションページ用カスタムスタイル (CSS)"
+  },
+  "HZ_MARKONHOVER_CR": {
+    "message": "カーソルを変更"
+  },
+  "HZ_MARKONHOVER_STYLED": {
+    "message": "アウトライン（カスタムスタイル）"
+  },
+  "HZ_MARKONHOVER_BOTH": {
+    "message": "両方"
+  },
+  "HZ_HIDEIDLECURSOR": {
+    "message": "ポップアップ上でアイドル時のカーソルを隠す"
+  },
+  "HZ_PLACEMENT_NOCOVER": {
+    "message": "覆わない"
+  },
+  "HZ_MINPOPUPDISTANCE": {
+    "message": "ポップアップとカーソル間の最小距離"
+  },
+  "HZ_HIDEIDLECURSOR_TIP": {
+    "message": "<b>-1</b> - 常に表示\n<b>0-49</b> - 常に非表示\n<b>&gt;=50</b> - 指定時間（ms）後に隠す"
+  },
+  "HZ_FZONPRESS_CLICK": {
+    "message": "クリック"
+  },
+  "HZ_FZONPRESS_LONG": {
+    "message": "長押し"
+  },
+  "SIV_CACHERES": {
+    "message": "解決したコンテンツをキャッシュ"
+  },
+  "HZ_PLACEMENT_CURCENTER": {
+    "message": "カーソルをポップアップの中央に"
+  },
+  "HZ_PILECYCLE": {
+    "message": "アルバム内を循環スクロール"
+  },
+  "APP_INSTALLED": {
+    "message": "拡張機能がインストールされました！"
+  },
+  "APP_UPDATED": {
+    "message": "拡張機能が新しいバージョンに更新されました！"
+  },
+  "GRNT_HELP": {
+    "message": "基本構文：<b>operator:URL</b>\n演算子：<b>!</b>（ブロック）、<b>~</b>（許可）。\n行の先頭に <b>;</b>（セミコロン）を付けると無効になります。\n演算子を重複させるとURLに正規表現を使用できます。\n*（アスタリスク）は任意のURL。\n\nimgurのみ許可\n<code>!:*\n~:https://imgur.com/</code>\n<br>\nいくつかのサイトをブロック\n<code>!:flickr.com/\n!:youtube.com/\n!!:^https?://www\\.ebay\\.\n!!:^ftp://</code>\n\nredditで /r/pics と /r/funny のみ許可\n<code>!:https://www.reddit.com/\n~~:^https://www\\.reddit\\.com/r/(?:pics|funny)/</code>"
+  },
+  "GRNT_WEBSITE": {
+    "message": "ウェブサイトルール："
+  },
+  "GRNT_ELEMENT": {
+    "message": "画像/リンク（要素を無視）ルール："
+  },
+  "IGNORE_ELEMENT": {
+    "message": "要素を無視..."
+  },
+  "CANNOT_FIND_URL": {
+    "message": "この要素のURLが見つかりません"
+  },
+  "ADD_TO_IGNORE_LIST": {
+    "message": "この項目を要素の無視リストに追加しますか？"
+  },
+  "DOWNLOAD_FAILED": {
+    "message": "ダウンロード失敗"
+  },
+  "DOWNLOAD_START": {
+    "message": "ダウンロード中..."
+  },
+  "DOWNLOAD_DONE": {
+    "message": "ダウンロード完了"
+  },
+  "INVALID_URL": {
+    "message": "無効なURL"
+  },
+  "APP_VERSIONINFO": {
+    "message": "このリリースの<a data-hl>ハイライト</a>を確認し、または完全な<a data-cl>変更履歴</a>を見てください！"
+  },
+  "HZ_DELAYONIDLE": {
+    "message": "マウス移動で遅延をリセット"
+  },
+  "HZ_PILEWHEEL_ON": {
+    "message": "有効"
+  },
+  "HZ_PILEWHEEL_HORIZ_ONLY": {
+    "message": "水平スクロールのみ"
+  },
+  "HZ_CAP_LINKTEXT": {
+    "message": "リンクテキストをキャプションとして扱う"
+  },
+  "HZ_AUTOPLAY": {
+    "message": "自動再生"
+  },
+  "HZ_MEDIAVOLUME": {
+    "message": "デフォルトのメディア音量 (%)"
+  },
+  "HZ_MEDIAVOLORIENT": {
+    "message": "音量コントロールの向き"
+  },
+  "HZ_MEDIAVOLORIENT_VERTICAL": {
+    "message": "垂直"
+  },
+  "HZ_MEDIAVOLORIENT_HORIZONTAL": {
+    "message": "水平"
+  },
+  "HZ_HIDECONTROLSDELAY": {
+    "message": "コントロールを隠すまでの時間"
+  },
+  "HZ_HIDECONTROLS_TIP": {
+    "message": "<b>-1</b> - 常に非表示\n<b>0</b> - 常に表示\n<b>&gt;0</b> - 指定時間（ms）後に隠す\n\n一時停止時やSpaceを押し続けているときも表示されます。Shift+Spaceで切り替え可能。"
+  },
+  "HZ_MEDIALOOP": {
+    "message": "メディアのループ動作"
+  },
+  "HZ_MEDIALOOP_DEFAULT": {
+    "message": "デフォルト（短いメディアのみ）"
+  },
+  "HZ_MEDIALOOP_ALWAYS": {
+    "message": "常にループ"
+  },
+  "HZ_MEDIALOOP_NEVER": {
+    "message": "ループしない"
+  },
+  "HZ_INVERTWHEEL": {
+    "message": "マウスホイールの方向を反転（音量とタイムライン）"
+  },
+  "HZ_SMOOTHSCROLL": {
+    "message": "スムーズスクロール対応（トラックパッド / スムーズスクロールマウス）"
+  },
+  "HZ_SCROLLDELAY": {
+    "message": "スクロール遅延 (ms)"
+  },
+  "ALLOW_USER_SCRIPTS": {
+    "message": "続行するには<a href=\"#\">拡張機能の詳細</a>でユーザースクリプトを許可する必要があります。その後ここに戻ってください。"
+  },
+  "ALLOW_DEV_MODE": {
+    "message": "続行するには<a href=\"#\">拡張機能ページ</a>でデベロッパーモードを有効にする必要があります。その後ここに戻ってください。"
+  },
+  "APP_READY": {
+    "message": "準備完了！「Imagus」が使用可能になりました。"
+  },
+  "ALLOW_USER_SCRIPTS_FF": {
+    "message": "続行するには<a href=\"#\">ユーザースクリプトを許可</a>する必要があります。"
+  },
+  "DEBUG_RULES": {
+    "message": "ルールのデバッグを有効化"
+  },
+  "OPTIONS": {
+    "message": "オプション"
+  },
+  "EDIT_SITE_RULE": {
+    "message": "サイトルールを編集..."
+  },
+  "HZ_GENERAL": {
+    "message": "一般"
+  },
+  "RESET_CONFIRM": {
+    "message": "すべての設定とSieveをデフォルトにリセットしますか？"
+  },
+  "HZ_ACTIVATION": {
+    "message": "有効化"
+  },
+  "HZ_ACTIONS": {
+    "message": "アクション"
+  },
+  "GET_HELP": {
+    "message": "ヘルプを取得"
+  },
+  "SIV_RULES_CNT": {
+    "message": "総ルール数（有効な数）"
+  },
+  "HZ_SAVEDIR": {
+    "message": "ダウンロード先フォルダ"
+  },
+  "HZ_SAVEDIR_TIP": {
+    "message": "ブラウザのダウンロードフォルダ内のサブフォルダ。空のままにすると直接ダウンロードに保存します。\n次のプレースホルダが使用できます：\n• <b>{page_domain}</b> - 保存元のページのドメイン\n• <b>{link_domain}</b> - ホバーしているURLのドメイン\n• <b>{file_domain}</b> - ダウンロードするURLのドメイン\n• <b>{y}</b> - 現在の年\n• <b>{m}</b> - 現在の月 (01-12)\n• <b>{d}</b> - 現在の日 (01-31)\n• <b>.</b> または <b>/</b> - 直接ダウンロードに保存しつつ、他の拡張機能の上書きを試みる\n\n例：<b>Imagus/{page_domain}/{y}_{m}_{d}</b>"
+  },
+  "CLEAR": {
+    "message": "クリア"
+  },
+  "ASYNC_RULES": {
+    "message": "非同期リクエストを強制"
+  },
+  "HZ_DISPLAYMESSAGES": {
+    "message": "情報メッセージを表示"
+  },
+  "HZ_USEANIMATIONS": {
+    "message": "スムーズな遷移を使用"
+  },
+  "HZ_CURSORHINTS": {
+    "message": "カーソル付近にホイールアクションアイコンを表示"
+  },
+  "HZ_CURSORHINTSONHOVERED": {
+    "message": "カーソル変更の代わりにカーソルヒントを表示"
+  },
+  "SC_ACTION_POPUP_CANCEL": {
+    "message": "まだ表示されていないポップアップをキャンセル"
+  },
+  "SC_ACTION_MEDIA_PLAY_PAUSE": {
+    "message": "再生または一時停止（長押しで2倍速）"
+  },
+  "SC_ACTION_GENERAL_PRELOAD": {
+    "message": "このページの画像を事前読み込み"
+  },
+  "SC_ACTION_GENERAL_TOGGLE_SITE": {
+    "message": "このサイトでImagusをオン/オフ"
+  },
+  "SC_ACTION_EDIT_SITE_RULE": {
+    "message": "現在のウェブサイトルールを編集"
+  },
+  "SC_ACTION_SAVE_SAVE": {
+    "message": "保存"
+  },
+  "SC_ACTION_SAVE_COPY_IMAGE": {
+    "message": "画像または動画フレームをコピー"
+  },
+  "SC_ACTION_SAVE_COPY_URL": {
+    "message": "URLをコピー（2回押すとキャプション）"
+  },
+  "SC_ACTION_VIEW_ZOOM_IN": {
+    "message": "ズームイン"
+  },
+  "SC_ACTION_VIEW_ZOOM_OUT": {
+    "message": "ズームアウト"
+  },
+  "SC_ACTION_ALBUM_GRID": {
+    "message": "アルバムグリッドの表示/非表示"
+  },
+  "SC_ACTION_VIEW_HI_RES": {
+    "message": "高解像度と低解像度を切り替え"
+  },
+  "SC_ACTION_VIEW_HI_RES_DEFAULT": {
+    "message": "解像度を切り替え、ページ再読み込みまでデフォルトを反転"
+  },
+  "SC_ACTION_POPUP_HIDE": {
+    "message": "ポップアップを隠し、読み込みを停止"
+  },
+  "SC_ACTION_VIEW_FULL_ZOOM": {
+    "message": "フルズームに入る/出る"
+  },
+  "SC_ACTION_VIEW_FULL_ZOOM_OTHER_MODE": {
+    "message": "もう一方の移動モードでフルズームに入る、またはモードを切り替え"
+  },
+  "SC_ACTION_MEDIA_CONTROLS": {
+    "message": "プレイヤーコントロールの表示/非表示"
+  },
+  "SC_ACTION_MEDIA_FORWARD": {
+    "message": "5秒進む"
+  },
+  "SC_ACTION_MEDIA_BACK": {
+    "message": "5秒戻る"
+  },
+  "SC_ACTION_MEDIA_FORWARD_LONG": {
+    "message": "15秒進む"
+  },
+  "SC_ACTION_MEDIA_BACK_LONG": {
+    "message": "15秒戻る"
+  },
+  "SC_ACTION_MEDIA_VOLUME_UP": {
+    "message": "音量を上げる"
+  },
+  "SC_ACTION_MEDIA_VOLUME_DOWN": {
+    "message": "音量を下げる"
+  },
+  "SC_ACTION_MEDIA_FASTER": {
+    "message": "速く"
+  },
+  "SC_ACTION_MEDIA_SLOWER": {
+    "message": "遅く"
+  },
+  "SC_ACTION_ALBUM_NEXT": {
+    "message": "次の項目"
+  },
+  "SC_ACTION_ALBUM_PREVIOUS": {
+    "message": "前の項目"
+  },
+  "SC_ACTION_ALBUM_FORWARD5": {
+    "message": "5項目進む"
+  },
+  "SC_ACTION_ALBUM_BACK5": {
+    "message": "5項目戻る"
+  },
+  "SC_ACTION_ALBUM_FIRST": {
+    "message": "最初の項目"
+  },
+  "SC_ACTION_ALBUM_LAST": {
+    "message": "最後の項目"
+  },
+  "SC_ACTION_ALBUM_JUMP": {
+    "message": "項目番号へ移動、またはキャプションを検索"
+  },
+  "SC_ACTION_MEDIA_NEXT_FRAME": {
+    "message": "次のフレーム（音声：4秒進む）"
+  },
+  "SC_ACTION_MEDIA_PREVIOUS_FRAME": {
+    "message": "前のフレーム（音声：4秒戻る）"
+  },
+  "SC_ACTION_VIEW_SCALE_UP": {
+    "message": "小さい画像の拡大をオン/オフ"
+  },
+  "SC_ACTION_VIEW_FULL_SPACE": {
+    "message": "利用可能なスペースをすべて使う設定をオン/オフ"
+  },
+  "SC_ACTION_CAPTION_WRAP": {
+    "message": "キャプションの折り返しを切り替え"
+  },
+  "SC_ACTION_CAPTION_CYCLE": {
+    "message": "キャプションの表示内容を循環"
+  },
+  "SC_ACTION_GENERAL_HISTORY": {
+    "message": "履歴に追加または削除"
+  },
+  "SC_ACTION_GENERAL_AUTO_HISTORY": {
+    "message": "ページ再読み込みまで自動履歴をオン/オフ"
+  },
+  "SC_ACTION_OPEN_SEND_TO": {
+    "message": "マークしたサイトに画像を送信"
+  },
+  "SC_ACTION_OPEN_SEND_TO_BACKGROUND": {
+    "message": "マークしたサイトに画像を送信（バックグラウンドタブ）"
+  },
+  "SC_ACTION_OPEN_TAB": {
+    "message": "新しいタブで開く"
+  },
+  "SC_ACTION_OPEN_BACKGROUND_TAB": {
+    "message": "バックグラウンドタブで開く"
+  },
+  "SC_ACTION_OPEN_WINDOW": {
+    "message": "ポップアップウィンドウで開く"
+  },
+  "SC_ACTION_MEDIA_MUTE": {
+    "message": "ミュート/ミュート解除"
+  },
+  "SC_ACTION_MEDIA_JUMP_TO_START": {
+    "message": "先頭へジャンプ"
+  },
+  "SC_ACTION_MEDIA_JUMP_TO_PERCENT": {
+    "message": "$1% へジャンプ",
+    "description": "$1 is a percentage of the video's length: 10, 20, … 90."
+  },
+  "SC_GROUP_POPUP": {
+    "message": "ポップアップ",
+    "description": "A heading for a group of actions in the shortcut editor."
+  },
+  "SC_GROUP_VIEW": {
+    "message": "表示とフルズーム",
+    "description": "A heading for a group of actions in the shortcut editor."
+  },
+  "SC_GROUP_ALBUM": {
+    "message": "アルバム",
+    "description": "A heading for a group of actions in the shortcut editor."
+  },
+  "SC_GROUP_MEDIA": {
+    "message": "動画と音声",
+    "description": "A heading for a group of actions in the shortcut editor."
+  },
+  "SC_GROUP_CAPTION": {
+    "message": "キャプション",
+    "description": "A heading for a group of actions in the shortcut editor."
+  },
+  "SC_GROUP_SAVE": {
+    "message": "保存とコピー",
+    "description": "A heading for a group of actions in the shortcut editor."
+  },
+  "SC_GROUP_OPEN": {
+    "message": "開くと送信",
+    "description": "A heading for a group of actions in the shortcut editor."
+  },
+  "SC_GROUP_GENERAL": {
+    "message": "一般",
+    "description": "A heading for a group of actions in the shortcut editor."
+  },
+  "SC_NOTE_SEEK_IN_ALBUMS": {
+    "message": "アルバム内で、「動画をシークするのに単一の右/左キーを使用」がオンの場合のみ",
+    "description": "Explains when Right/Left (and Shift+Right/Left) seek a video in an album; shown as \"Right: …\".  Quotes the option SC_SINGLE_ARROW_SEEK, so keep the two in step.  The invisible word joiner after the slash keeps \"Right/Left\" on one line."
+  },
+  "SC_KEY_MIDDLE_BUTTON": {
+    "message": "中クリック",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_BACK_BUTTON": {
+    "message": "戻るボタン",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_FORWARD_BUTTON": {
+    "message": "進むボタン",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_BACKSPACE": {
+    "message": "Backspace",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_TAB": {
+    "message": "Tab",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_ESC": {
+    "message": "Esc",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_SPACE": {
+    "message": "Space",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_ENTER": {
+    "message": "Enter",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_INSERT": {
+    "message": "Insert",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_DELETE": {
+    "message": "Delete",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_HOME": {
+    "message": "Home",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_END": {
+    "message": "End",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_PAGE_UP": {
+    "message": "Page Up",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_PAGE_DOWN": {
+    "message": "Page Down",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_LEFT": {
+    "message": "Left",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_UP": {
+    "message": "Up",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_RIGHT": {
+    "message": "Right",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_DOWN": {
+    "message": "Down",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_CTRL": {
+    "message": "Ctrl",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_SHIFT": {
+    "message": "Shift",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_ALT": {
+    "message": "Alt",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_META": {
+    "message": "Meta",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_OPTION": {
+    "message": "Option",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_COMMAND": {
+    "message": "Cmd",
+    "description": "A key name, as shown in a shortcut such as \"Ctrl+Shift+O\"."
+  },
+  "SC_KEY_TAP": {
+    "message": "$1（タップ）",
+    "description": "A shortcut made by tapping a modifier key by itself.  $1 is the key, such as \"Shift\"."
+  },
+  "SC_CONTEXT_PENDING": {
+    "message": "待機中のポップアップ",
+    "description": "Where an action works, shown under its name in the shortcut editor, e.g., \"Pop-up · Video/audio\"."
+  },
+  "SC_CONTEXT_POPUP": {
+    "message": "ポップアップ",
+    "description": "Where an action works, shown under its name in the shortcut editor, e.g., \"Pop-up · Video/audio\"."
+  },
+  "SC_CONTEXT_VISIBLE": {
+    "message": "表示中のポップアップ",
+    "description": "Where an action works, shown under its name in the shortcut editor, e.g., \"Pop-up · Video/audio\"."
+  },
+  "SC_CONTEXT_FULL_ZOOM": {
+    "message": "フルズーム",
+    "description": "Where an action works, shown under its name in the shortcut editor, e.g., \"Pop-up · Video/audio\"."
+  },
+  "SC_CONTEXT_ALBUM": {
+    "message": "アルバム",
+    "description": "Where an action works, shown under its name in the shortcut editor, e.g., \"Pop-up · Video/audio\"."
+  },
+  "SC_CONTEXT_VIDEO": {
+    "message": "動画/音声",
+    "description": "Where an action works, shown under its name in the shortcut editor, e.g., \"Pop-up · Video/audio\"."
+  },
+  "SC_CONTEXT_IMAGE": {
+    "message": "画像",
+    "description": "Where an action works, shown under its name in the shortcut editor, e.g., \"Pop-up · Video/audio\"."
+  },
+  "SC_CONTEXT_SINGLE_ARROW_SEEK": {
+    "message": "単一矢印シーク",
+    "description": "Where an action works, shown under its name in the shortcut editor, e.g., \"Pop-up · Video/audio\"."
+  },
+  "SC_CONTEXT_NOT": {
+    "message": "$1でない",
+    "description": "Negates a context, e.g., \"not Full-zoom\"."
+  },
+  "SC_CONTEXT_OR": {
+    "message": "または",
+    "description": "Joins two contexts, e.g., \"not Album, or Single-arrow seeking\"."
+  },
+  "SC_NOTE_ONLY_WHEN": {
+    "message": "次の場合のみ：$1",
+    "description": "Explains a shortcut that only works in some contexts; $1 lists them.  Shown as \"Right: only when: …\"."
+  },
+  "SC_EDITOR_STOP_LISTENING": {
+    "message": "リスニングを停止"
+  },
+  "SC_EDITOR_LISTENING_PROMPT": {
+    "message": "キーまたはマウスボタンを押してください…",
+    "description": "Shown in a field that's waiting for a key or mouse button."
+  },
+  "SC_EDITOR_SEARCH_PLACEHOLDER": {
+    "message": "アクションまたはキーを検索"
+  },
+  "SC_EDITOR_CLEAR_SEARCH": {
+    "message": "検索をクリア"
+  },
+  "SC_EDITOR_KEY_SEARCH_TITLE": {
+    "message": "クリック後、キーまたはマウスボタンを押して割り当てられたアクションを検索"
+  },
+  "SC_EDITOR_ACTION_FILTER_TITLE": {
+    "message": "ショートカットが変更されているかどうかでアクションを表示"
+  },
+  "SC_EDITOR_STATUS_FILTER_TITLE": {
+    "message": "ショートカットの状態でアクションを表示"
+  },
+  "SC_EDITOR_CLEAR_FILTERS": {
+    "message": "フィルターをクリア"
+  },
+  "SC_EDITOR_CLEAR_FILTERS_TITLE": {
+    "message": "すべてのアクションを表示：両方のメニューをリセットし検索をクリア"
+  },
+  "SC_EDITOR_RESET_HEADING": {
+    "message": "ショートカットをリセット"
+  },
+  "SC_EDITOR_RESET_DESCRIPTION": {
+    "message": "すべてのアクションをデフォルトのショートカットに復元し、変更をすべて削除します。"
+  },
+  "SC_EDITOR_RESET_ALL": {
+    "message": "↺ すべてのショートカットをリセット…",
+    "description": "A button; the ellipsis means it asks for confirmation."
+  },
+  "SC_EDITOR_RESET_ALL_CONFIRM": {
+    "message": "すべてのアクションをデフォルトのショートカットに復元してよろしいですか？"
+  },
+  "SC_EDITOR_FILTER_ALL": {
+    "message": "すべて",
+    "description": "An option in the menu that filters actions by whether their shortcuts are modified."
+  },
+  "SC_EDITOR_FILTER_MODIFIED": {
+    "message": "変更済み",
+    "description": "An option in the menu that filters actions by whether their shortcuts are modified."
+  },
+  "SC_EDITOR_FILTER_DEFAULT": {
+    "message": "デフォルト",
+    "description": "An option in the menu that filters actions by whether their shortcuts are modified."
+  },
+  "SC_EDITOR_FILTER_ANY_STATUS": {
+    "message": "すべての状態",
+    "description": "An option in the menu that filters actions by the status of their shortcuts."
+  },
+  "SC_EDITOR_FILTER_NOT_SET": {
+    "message": "未設定",
+    "description": "An option in the menu that filters actions by the status of their shortcuts."
+  },
+  "SC_EDITOR_FILTER_SET": {
+    "message": "設定済み",
+    "description": "An option in the menu that filters actions by the status of their shortcuts."
+  },
+  "SC_EDITOR_FILTER_UNIQUE": {
+    "message": "一意",
+    "description": "An option in the menu that filters actions by the status of their shortcuts."
+  },
+  "SC_EDITOR_FILTER_CONFLICTING": {
+    "message": "競合",
+    "description": "An option in the menu that filters actions by the status of their shortcuts."
+  },
+  "SC_EDITOR_FILTER_SHARED": {
+    "message": "共有",
+    "description": "An option in the menu that filters actions by the status of their shortcuts."
+  },
+  "SC_EDITOR_FILTER_REUSED": {
+    "message": "競合 / 共有",
+    "description": "An option in the menu that filters actions by the status of their shortcuts."
+  },
+  "SC_EDITOR_SHOW_CONFLICTING": {
+    "message": "競合するショートカットを持つアクションを表示"
+  },
+  "SC_EDITOR_SHOW_SHARED": {
+    "message": "共有ショートカットを持つアクションを表示"
+  },
+  "SC_EDITOR_CONFLICTING_SHORTCUT": {
+    "message": "⚠ $1 件の競合ショートカット",
+    "description": "Part of the line counting the shortcuts that never run.  $1 is 1."
+  },
+  "SC_EDITOR_CONFLICTING_SHORTCUTS": {
+    "message": "⚠ $1 件の競合ショートカット",
+    "description": "Part of the line counting the shortcuts that never run.  $1 is a number greater than 1."
+  },
+  "SC_EDITOR_SHARED_SHORTCUT": {
+    "message": "$1 件の共有ショートカット",
+    "description": "Part of the line counting the shortcuts that run different actions in different contexts.  $1 is 1."
+  },
+  "SC_EDITOR_SHARED_SHORTCUTS": {
+    "message": "$1 件の共有ショートカット",
+    "description": "Part of the line counting the shortcuts that run different actions in different contexts.  $1 is a number greater than 1."
+  },
+  "SC_EDITOR_KEY_SEARCH_LABEL": {
+    "message": "キーに割り当てられたアクションを検索",
+    "description": "The key-search button's name for screen readers."
+  },
+  "SC_EDITOR_NO_MATCHES": {
+    "message": "一致するアクションがありません。"
+  },
+  "SC_EDITOR_RESET_ACTION": {
+    "message": "変更済み：クリックしてこのアクションのデフォルトショートカットを復元"
+  },
+  "SC_EDITOR_BINDING_NOTE": {
+    "message": "$1: $2。",
+    "description": "A tooltip on a shortcut chip's note icon.  $1 is a shortcut, such as \"Right\"; $2 explains when it works."
+  },
+  "SC_EDITOR_ADD": {
+    "message": "追加",
+    "description": "A button that records a new shortcut for an action."
+  },
+  "SC_EDITOR_ADD_TITLE": {
+    "message": "ショートカットを追加：クリック後に押してください"
+  },
+  "SC_EDITOR_NEW_SHORTCUT_FOR": {
+    "message": "$1 の新しいショートカット：キーまたはマウスボタンを押してください",
+    "description": "For screen readers.  $1 is a quoted action name."
+  },
+  "SC_EDITOR_QUOTED": {
+    "message": "「$1」",
+    "description": "Quotes an action name; use your language's quotation marks."
+  },
+  "SC_EDITOR_LIST_AND": {
+    "message": "$1 と $2",
+    "description": "Joins action names, e.g., “Next item” and “Play or pause”."
+  },
+  "SC_EDITOR_ACTIVATION_KEY_CONFLICT": {
+    "message": "$1 はこのアクションを実行しません：そのキーを押し続けるとポップアップが有効化されるため、タップをショートカットにできません。",
+    "description": "$1 is a modifier tap, such as \"Shift (tap)\"."
+  },
+  "SC_EDITOR_CONFLICT_ONE": {
+    "message": "$1 はこのアクションを実行しません：$2 が適用される場所で優先されます。",
+    "description": "$1 is a shortcut; $2 is a quoted action name."
+  },
+  "SC_EDITOR_CONFLICT_MANY": {
+    "message": "$1 はこのアクションを実行しません：$2 が適用される場所で優先されます。",
+    "description": "$1 is a shortcut; $2 is a list of quoted action names."
+  },
+  "SC_EDITOR_SHARED_ONE": {
+    "message": "$1 は $2 と共有されており、そちらが適用される場所で優先されます。",
+    "description": "$1 is a shortcut; $2 is a quoted action name."
+  },
+  "SC_EDITOR_SHARED_MANY": {
+    "message": "$1 は $2 と共有されており、そちらが適用される場所で優先されます。",
+    "description": "$1 is a shortcut; $2 is a list of quoted action names."
+  },
+  "SC_EDITOR_REMOVE_HERE": {
+    "message": "ここで $1 を削除",
+    "description": "A button.  $1 is a shortcut, such as \"Ctrl+Z\"."
+  },
+  "SC_EDITOR_REMOVE_FROM": {
+    "message": "$1 から削除",
+    "description": "A button.  $1 is a quoted action name."
+  },
+  "SC_EDITOR_TAKES_PRIORITY": {
+    "message": "$1 より優先",
+    "description": "A tooltip on a shortcut.  $1 is one or more quoted action names."
+  },
+  "SC_EDITOR_REMOVE": {
+    "message": "削除",
+    "description": "The tooltip of the × on a shortcut."
+  },
+  "SC_SINGLE_ARROW_SEEK": {
+    "message": "アルバム内の動画シークに単一の <b>右/左</b> キーを使用",
+    "description": "An option.  SC_NOTE_SEEK_IN_ALBUMS quotes it, so keep the two in step."
+  },
+  "SC_EDITOR_HEADING": {
+    "message": "キーボードとマウスのショートカット"
+  },
+  "SC_EDITOR_ISSUES": {
+    "message": "問題：$1",
+    "description": "The heading of an action's collapsible list of conflicting and shared shortcuts.  $1 is the counts, e.g., \"⚠ Conflicts (2) ⋅ Shared (1)\"."
+  },
+  "SC_EDITOR_ISSUES_CONFLICTS": {
+    "message": "⚠ 競合 ($1)",
+    "description": "Part of the Issues heading.  $1 is how many of the action's shortcuts conflict."
+  },
+  "SC_EDITOR_ISSUES_SHARED": {
+    "message": "共有 ($1)",
+    "description": "Part of the Issues heading.  $1 is how many of the action's shortcuts are shared with other actions."
+  }
+}
